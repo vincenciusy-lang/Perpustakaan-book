@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 240" role="img" aria-label="Tumpukan buku">
+<ellipse cx="210" cy="222" rx="170" ry="12" fill="#000" opacity=".18"/>
+<g><rect x="70" y="170" width="250" height="40" rx="6" fill="#c2674a"/><rect x="82" y="182" width="226" height="5" rx="2.5" fill="#fff" opacity=".5"/>
+<rect x="95" y="130" width="220" height="40" rx="6" fill="#e0a458"/><rect x="107" y="142" width="196" height="5" rx="2.5" fill="#fff" opacity=".5"/>
+<rect x="60" y="90" width="240" height="40" rx="6" fill="#3d6b5e"/><rect x="72" y="102" width="216" height="5" rx="2.5" fill="#fff" opacity=".5"/></g>
+<g transform="translate(130 20) rotate(-6 80 40)"><path d="M0 70Q80 40 160 70V30Q80 0 0 30Z" fill="#fff6e0"/><path d="M80 18V58" stroke="#d9b38c" stroke-width="3"/><path d="M14 40Q45 28 70 38M14 52Q45 40 70 50M90 38Q115 28 146 40M90 50Q115 40 146 52" stroke="#c9b48c" stroke-width="2.5" fill="none" stroke-linecap="round"/></g>
+<g fill="#ffe7a8"><circle cx="355" cy="60" r="4"/><circle cx="380" cy="110" r="3"/><circle cx="40" cy="70" r="3"/><circle cx="25" cy="130" r="4"/></g>
+</svg>
